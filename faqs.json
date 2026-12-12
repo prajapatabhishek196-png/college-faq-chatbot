@@ -1,0 +1,63 @@
+[
+  {
+    "question": "How do I apply for admission?",
+    "keywords": [
+      "admission",
+      "apply",
+      "application",
+      "enroll"
+    ],
+    "answer": "For admission, check your college's official admission portal or contact the admissions office. This demo does not contain institution-specific procedures."
+  },
+  {
+    "question": "Where can I ask about fees?",
+    "keywords": [
+      "fee",
+      "fees",
+      "payment",
+      "tuition"
+    ],
+    "answer": "For current fee amounts, due dates, and payment methods, contact the accounts office or check the official student portal."
+  },
+  {
+    "question": "How can I get my exam timetable?",
+    "keywords": [
+      "exam",
+      "timetable",
+      "schedule",
+      "date"
+    ],
+    "answer": "Check the official student portal or examination office for the latest examination timetable."
+  },
+  {
+    "question": "What are the attendance rules?",
+    "keywords": [
+      "attendance",
+      "absence",
+      "present",
+      "percentage"
+    ],
+    "answer": "Attendance requirements vary by institution and course. Please confirm the current rule in your college handbook or with your department."
+  },
+  {
+    "question": "What are the library timings?",
+    "keywords": [
+      "library",
+      "timing",
+      "hours",
+      "books"
+    ],
+    "answer": "Library hours can change during holidays and examination periods. Please check the library notice board or contact library staff."
+  },
+  {
+    "question": "How do I contact the college office?",
+    "keywords": [
+      "contact",
+      "office",
+      "phone",
+      "email",
+      "help"
+    ],
+    "answer": "Use the contact details published on your college's official website or student portal."
+  }
+]
