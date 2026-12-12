@@ -6,7 +6,7 @@ st.set_page_config(page_title="College FAQ Chatbot", page_icon="🎓")
 st.title("College FAQ Chatbot")
 st.write("A simple FAQ assistant that finds answers from a local knowledge base.")
 
-faq_path = Path(__file__).parent / "data" / "faqs.json"
+faq_path = Path(__file__).parent / "faqs.json"
 with faq_path.open(encoding="utf-8") as f:
     faqs = json.load(f)
 
